@@ -51,7 +51,7 @@ const formatRupiah = (angka: number) => {
 
   return (
     <>
-      <div className="text-xl font-bold mb-4"> Tampil Data Barang</div>
+      <div className="text-xl font-bold mb-4"> Tampil Barang</div>
 
       {/* {buat tombol tambah data} */}
       <div className="my-5 lg:text-right md:text-left text-center">
